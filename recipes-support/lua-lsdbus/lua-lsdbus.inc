@@ -4,11 +4,11 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=4fbd65380cdd255951079008b364516c"
 
 PACKAGES =+ "${PN}-tools ${PN}-test"
 
-PV = "1.0.0~rc1+git"
+PV = "1.0.0~rc3"
 BRANCH = "master"
 SRC_URI = "git://github.com/kmarkus/lsdbus.git;protocol=https;branch=${BRANCH}"
 
-SRCREV = "e9da2519705418e92e39d10a9355647610879902"
+SRCREV = "cea24c50bdc6993d783ba230d7b8e09ed89c97ed"
 
 S = "${WORKDIR}/git"
 
