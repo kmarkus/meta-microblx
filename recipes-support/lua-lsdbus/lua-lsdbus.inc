@@ -8,7 +8,7 @@ PV = "1.0.0~rc3"
 BRANCH = "master"
 SRC_URI = "git://github.com/kmarkus/lsdbus.git;protocol=https;branch=${BRANCH}"
 
-SRCREV = "cea24c50bdc6993d783ba230d7b8e09ed89c97ed"
+SRCREV = "bc61775adffb11afe4ece80760baee18f569dd61"
 
 S = "${WORKDIR}/git"
 
@@ -30,13 +30,13 @@ FILES:${PN}-tools += " \
 	${bindir}/lsdb-prop \
 "
 
-FILES:${PN}-test = "${datadir}/${BPN}/test"
+FILES:${PN}-test = "${datadir}/${BPN}/test ${datadir}/${BPN}/tools"
 RDEPENDS:${PN}-test += "${PN}"
 
 # the unit tests run as ptests with ${LSDBUS_LUA} in a private dbus
 # session (see files/run-ptest). Needs 'ptest' in DISTRO_FEATURES.
 SRC_URI += "file://run-ptest"
-RDEPENDS:${PN}-ptest += "${PN}-test ${LSDBUS_LUA} luaunit dbus"
+RDEPENDS:${PN}-ptest += "${PN}-test ${LSDBUS_LUA} luaunit dbus uutils"
 
 do_install_ptest() {
 	sed -i -e 's|@LUA@|${LSDBUS_LUA}|g' -e 's|@BPN@|${BPN}|g' ${D}${PTEST_PATH}/run-ptest
