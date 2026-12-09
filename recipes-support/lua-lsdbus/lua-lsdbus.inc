@@ -8,7 +8,7 @@ PV = "1.0.0~rc3"
 BRANCH = "master"
 SRC_URI = "git://github.com/kmarkus/lsdbus.git;protocol=https;branch=${BRANCH}"
 
-SRCREV = "bc61775adffb11afe4ece80760baee18f569dd61"
+SRCREV = "dcdda492e12e3e15ca2bddfd59d57e606e0752fb"
 
 S = "${WORKDIR}/git"
 
