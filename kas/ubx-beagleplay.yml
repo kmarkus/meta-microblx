@@ -37,7 +37,7 @@ local_conf_header:
 repos:
   # this layer (contains this kas file); wrynose branch
   meta/meta-microblx:
-    url: "git@github.com:kmarkus/meta-microblx"
+    url: "git@gitlab.com:kmarkus/meta-microblx.git"
     refspec: "wrynose"
 
   # --- core: separate repos replacing the retired poky combo ---

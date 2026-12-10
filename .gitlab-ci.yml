@@ -34,7 +34,7 @@ parse:
       ref=$(sed -n '/meta\/meta-microblx:/,/refspec:/ s/.*refspec: *"\(.*\)"/\1/p' kas/ubx-bbb.yml)
     - git -c init.defaultBranch=ci clone -q --no-checkout "$CI_PROJECT_DIR" /tmp/layer
     - git -C /tmp/layer update-ref "refs/heads/$ref" "$CI_COMMIT_SHA"
-    - export KAS_PREMIRRORS="git@github.com:kmarkus/meta-microblx file:///tmp/layer"
+    - export KAS_PREMIRRORS="git@gitlab.com:kmarkus/meta-microblx.git file:///tmp/layer"
     - mkdir -p "$KAS_WORK_DIR"
     # cached clones: drop the local branches, a legacy refspec checkout then
     # recreates them from the freshly fetched origin instead of staying stale
