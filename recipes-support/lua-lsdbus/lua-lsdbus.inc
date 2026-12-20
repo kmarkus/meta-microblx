@@ -4,11 +4,11 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=4fbd65380cdd255951079008b364516c"
 
 PACKAGES =+ "${PN}-tools ${PN}-test"
 
-PV = "1.0.0~rc3"
+PV = "1.0.0~rc4"
 BRANCH = "master"
 SRC_URI = "git://github.com/kmarkus/lsdbus.git;protocol=https;branch=${BRANCH}"
 
-SRCREV = "dcdda492e12e3e15ca2bddfd59d57e606e0752fb"
+SRCREV = "bbb6766926fe9e8a43046ea91b5cfd1846467ce1"
 
 
 inherit cmake pkgconfig ptest
