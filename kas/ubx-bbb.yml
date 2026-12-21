@@ -29,7 +29,7 @@ local_conf_header:
 repos:
   meta/meta-microblx:
     url: "git@gitlab.com:kmarkus/meta-microblx.git"
-    refspec: "dev"
+    refspec: "scarthgap"
 
   meta/poky:
     url: "https://git.yoctoproject.org/poky"
