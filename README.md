@@ -48,7 +48,7 @@ Recipes
 
 microblx comes in three flavors (all share `microblx.inc`):
 
-- `microblx` -- latest release (0.9.2, `master`)
+- `microblx` -- latest release (1.0.0, `master`)
 - `microblx-devel` -- pinned snapshot of the `dev` branch
 - `microblx-latest` -- AUTOREV tip of the `dev` branch
 
@@ -62,7 +62,7 @@ Further recipes:
   (`BBCLASSEXTEND` native/nativesdk), needed when building external
   block projects
 - `recipes-support/` -- runtime dependencies: `uutils`, `liblfds`
-  (6.1.1, only for the 0.9.2 `microblx` release recipe),
+  (6.1.1, unused since microblx 1.0.0),
   `luasocket-jit`, `lua-json`, `lua-compat53`,
   `lua-optparse`, `lua-lsdbus`/`luajit-lsdbus`, `ffi-reflect`,
   `cproto-native`
