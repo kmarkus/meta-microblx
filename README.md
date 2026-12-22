@@ -3,7 +3,7 @@ meta-microblx: bitbake layer for the microblx framework
 
 This layer provides recipes for the [microblx](https://github.com/kmarkus/microblx)
 real-time function block framework and its runtime dependencies
-(LuaJIT modules, liblfds, ...).
+(LuaJIT modules, ...).
 
 Dependencies
 ------------
@@ -61,11 +61,9 @@ Further recipes:
 - `microblx-build-tools` -- `ubx-tocarr` build helper
   (`BBCLASSEXTEND` native/nativesdk), needed when building external
   block projects
-- `recipes-support/` -- runtime dependencies: `uutils`, `liblfds`
-  (6.1.1, unused since microblx 1.0.0),
-  `luasocket-jit`, `lua-json`, `lua-compat53`,
-  `lua-optparse`, `lua-lsdbus`/`luajit-lsdbus`, `ffi-reflect`,
-  `cproto-native`
+- `recipes-support/` -- runtime dependencies: `uutils`, `luasocket-jit`,
+  `lua-json`, `lua-compat53`, `lua-optparse`, `lua-lsdbus`/`luajit-lsdbus`,
+  `ffi-reflect`, `cproto-native`
 - `recipes-devtools/luaunit` -- Lua unit testing framework (used by
   the ptests)
 
